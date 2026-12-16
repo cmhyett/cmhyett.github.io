@@ -1,0 +1,143 @@
+# Talks and conference abstracts. Read by build.py for /talks/ and the CV.
+# Authors are "First Last", in the order on the abstract. Talks where I am first
+# author go under "Talks" on the CV; the rest go under "Co-authored abstracts".
+# date: YYYY, YYYY-MM or YYYY-MM-DD. url: the abstract or slides, if public.
+
+- id: aps-dfd-2023-velocity-gradient
+  title: Velocity gradient prediction using parameterized Lagrangian deformation models
+  authors: [Criston Hyett, Yifeng Tian, Mikhail Stepanov, Daniel Livescu, Michael Chertkov]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2023-11
+
+- id: aps-dfd-2022-applicability
+  title: Applicability of Machine Learning Methodologies to Model the Statistical Evolution of the Coarse-Grained Velocity Gradient Tensor
+  authors: [Criston Hyett, Yifeng Tian, Michael Woodward, Michael Chertkov, Daniel Livescu, Mikhail Stepanov]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2022-11
+  old_permalinks:
+    - /talk/2022-01-01-Applicability-of-Machine-Learning-Methodologies-to-Model-the-Statistical-Evolution-of-the-Coarse-Grained-Velocity-Gradient-Tensor
+
+- id: aps-dfd-2022-lles
+  title: Lagrangian Large Eddy Simulations via Physics-Informed Machine Learning
+  authors: [Michael Chertkov, Yifeng Tian, Mikhail Stepanov, Chris Fryer, Michael Woodward, Criston Hyett, Daniel Livescu]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2022-11
+  url: https://meetings-archive.aps.org/dfd/2022/a21/2/
+  old_permalinks:
+    - /talk/2022-01-01-Lagrangian-Large-Eddy-Simulations-via-Physics-Informed-Machine-Learning
+
+- id: aps-dfd-2022-sph-shocks
+  title: "Physics Informed Machine Learning with Smoothed Particle Hydrodynamics: Compressiblity and Shocks"
+  authors: [Michael Woodward, Yifeng Tian, Criston Hyett, Chris Fryer, Daniel Livescu, Mikhail Stepanov, Michael Chertkov]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2022-11
+  old_permalinks:
+    - /talk/2022-01-01-Physics-Informed-Machine-Learning-with-Smoothed-Particle-Hydrodynamics-Compressiblity-and-Shocks
+
+- id: aps-dfd-2022-rom
+  title: Physics-informed Machine Learning for Reduced-order Modeling of Lagrangian Turbulence
+  authors: [Yifeng Tian, Michael Woodward, Mikhail Stepanov, Chris Fryer, Criston Hyett, Michael Chertkov, Daniel Livescu]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2022-11
+  old_permalinks:
+    - /publication/2022-01-01-Physics-informed-Machine-Learning-for-Reduced-order-Modeling-of-Lagrangian-Turbulence
+
+- id: aps-dfd-2021-vgt-evolution
+  title: Machine Learning Statistical Evolution of the Coarse-Grained Velocity Gradient Tensor
+  authors: [Criston Hyett, Michael Chertkov, Yifeng Tian, Daniel Livescu, Mikhail Stepanov]
+  venue: APS Division of Fluid Dynamics Meeting
+  session: E31.009
+  date: 2021-11-20
+  location: Phoenix, AZ
+  old_permalinks:
+    - /talk/2021-01-01-Machine-Learning-Statistical-Evolution-of-the-Coarse-Grained-Velocity-Gradient-Tensor
+  abstract: >-
+    We exploit recent advances in physics-informed machine learning and
+    phenomenological theories of turbulence to develop parameterized stochastic
+    differential equations (SDEs) coupling the Lagrangian evolution of a fluid
+    volume to the coarse-grained velocity gradient tensor; resulting in a reduced
+    order model for incompressible turbulence. Choosing minimal representations
+    of fluid geometry and velocity gradient tensor, we search for local
+    approximations to nonlinear (pressure and subgrid) terms. The goal is
+    achieved by optimizing physics-informed neural networks - dependent on the
+    coupled system of fluid geometry and velocity gradient tensor - over high
+    fidelity Lagrangian direct numerical simulation data. We demonstrate the
+    ability of the parameterized SDEs to reproduce the topological statistics of
+    the coarse-grained velocity gradient tensor, as well as the shape
+    distributions of the respective fluid elements.
+
+- id: aps-dfd-2021-vgt-data
+  title: Data-Analysis of the Coarse-Grained Velocity Gradient Tensor
+  authors: [Criston Hyett, Yifeng Tian, Michael Chertkov, Daniel Livescu, Mikhail Stepanov]
+  venue: APS Division of Fluid Dynamics Meeting
+  session: N01.011
+  date: 2021
+  old_permalinks:
+    - /talk/2021-01-01-Data-Analysis-of-the-Coarse-Grained-Velocity-Gradient-Tensor
+
+- id: aps-dfd-2021-lles-sph
+  title: Machine Learning Lagrangian Large Eddy Simulations with Smoothed Particle Hydrodynamics
+  authors: [Yifeng Tian, Michael Chertkov, Michael Woodward, Mikhail Stepanov, Chris Fryer, Criston Hyett, Daniel Livescu]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2021-11
+  url: https://meetings-archive.aps.org/dfd/2021/a11/8/
+  old_permalinks:
+    - /talk/2021-01-01-Machine-Learning-Lagrangian-Large-Eddy-Simulations-with-Smoothed-Particle-Hydrodynamics
+
+- id: aps-dfd-2021-sph-inverse
+  title: "Physics Informed Machine Learning of Smooth Particle Hydrodynamics: Solving Inverse Problems using a mixed mode approach"
+  authors: [Michael Woodward, Michael Chertkov, Yifeng Tian, Mikhail Stepanov, Daniel Livescu, Criston Hyett, Chris Fryer]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2021
+  old_permalinks:
+    - /talk/2021-01-01-Physics-Informed-Machine-Learning-of-Smooth-Particle-Hydrodynamics-Solving-Inverse-Problems-using-a-mixed-mode-approach
+
+- id: aps-dfd-2021-sph-validation
+  title: "Physics Informed Machine Learning of Smooth Particle Hydrodynamics: Validation of the Lagrangian Turbulence Approach"
+  authors: [Michael Woodward, Yifeng Tian, Michael Chertkov, Mikhail Stepanov, Daniel Livescu, Criston Hyett, Chris Fryer]
+  venue: APS Division of Fluid Dynamics Meeting
+  date: 2021
+  old_permalinks:
+    - /talk/2021-01-01-Physics-Informed-Machine-Learning-of-Smooth-Particle-Hydrodynamics-Validation-of-the-Lagrangian-Turbulence-Approach
+
+- id: brown-bag-2021
+  title: "Machine Learning Stochastic Differential Equations: Applications in Reduced Order Models of Turbulence"
+  authors: [Criston Hyett]
+  venue: University of Arizona, SIAM Student Brown Bag Colloquium
+  date: 2021-03-26
+  location: Online
+  abstract: >-
+    The ubiquity of turbulence, as well as the importance and difficulty of its
+    simulation are well-known. To combat the computational complexity,
+    physically motivated phenomenological theories of reduced-order models have
+    been hypothesized. While very interpretable, these theories struggle to
+    match DNS results. We look to extend these phenomenological models, via
+    neural networks. In this talk, I will focus mainly on our general training
+    methodology to learn extensions to stochastic differential equations, and
+    then touch on our applications to turbulence at the end.
+
+- id: aps-dfd-2020-geometry
+  title: Machine Learning Statistical Lagrangian Geometry of Turbulence
+  authors: [Criston Hyett, Michael Chertkov, Yifeng Tian, Daniel Livescu]
+  venue: APS Division of Fluid Dynamics Meeting
+  session: S01.024
+  date: 2020-11-21
+  location: Online
+  old_permalinks:
+    - /talk/2020-01-01-Machine-Learning-Statistical-Lagrangian-Geometry-of-Turbulence
+  abstract: >-
+    Recently, there has been a lot of interest in applying machine learning
+    techniques to capture Lagrangian dynamics of fluid particles in turbulent
+    flows. We extend this work in search of Lagrangian dynamics of
+    coarse-grained fluid volume/geometry and velocity gradient. Our work builds
+    on the machine learning of Lagrangian dynamics, as well as the development
+    of phenomenological reduced order models by approximating the closure of a
+    physics-based model using neural networks to create a parameterized
+    stochastic differential equation; coupling the evolution of the geometry to
+    the evolution of the coarse-grained dynamical quantities; including
+    deterministic and stochastic dynamics. Further, because the stochastic
+    terms are themselves parameterized, we are able to target higher-order
+    moments of dynamical quantities of interest. We train and evaluate the
+    parameterized SDE against filtered Lagrangian DNS data to obtain a
+    data-driven closure to the hypothesized model. We then evaluate the trained
+    model to recover the learned insights to the phenomenological model.

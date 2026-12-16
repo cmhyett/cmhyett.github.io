@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}CV · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% macro entries(items) %}
+<ul class="entries">
+{% for e in items %}
+  <li><span class="when">{{ e._range }}</span><div>{{ caller(e) }}</div></li>
+{% endfor %}
+</ul>
+{% endmacro %}
+{% block main %}
+<h1>Curriculum vitae</h1>
+<p><a href="/cv.pdf">Download as PDF</a></p>
+
+<h2>Fields of interest</h2>
+<p>{{ cv.fields_of_interest | join(", ") }}</p>
+
+<h2>Education</h2>
+{% call(e) entries(cv.education) %}<strong>{{ e.degree }}, {{ e.subject }}</strong>, {{ e.institution }}{% endcall %}
+
+<h2>Research</h2>
+{% call(e) entries(cv.research) %}<strong>{{ e.title }}</strong><br>{{ e.description }}<br><em>{{ e.keywords | join(", ") }}</em>{% endcall %}
+
+<h2>Work experience</h2>
+{% call(e) entries(cv.positions) %}<strong>{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</strong>, {{ e.organization }}{% if e.location %}, {{ e.location }}{% endif %}
+{% if e.details %}<ul>{% for d in e.details %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}{% endcall %}
+
+<h2>Fellowships and awards</h2>
+{% call(e) entries(cv.awards) %}<strong>{{ e.title }}</strong>, {{ e.organization }}{% endcall %}
+
+<h2>Publications</h2>
+<ul class="pubs">
+{% for p in pubs %}
+{% include "pub.html" %}
+{% endfor %}
+</ul>
+
+<h2>Talks</h2>
+<ul class="pubs">
+{% for t in my_talks %}
+{% include "talk.html" %}
+{% endfor %}
+</ul>
+
+<h2>Service and leadership</h2>
+{% call(e) entries(cv.service) %}{{ e.title }}{% endcall %}
+
+<h2>Development tools</h2>
+<ul class="plain">
+  <li><strong>Languages:</strong> {% for l in cv.programming_languages %}{{ l.name }}{% if l.level %} ({{ l.level | lower }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</li>
+{% for s in cv.skills %}
+  <li><strong>{{ s.label }}:</strong> {{ s["items"] | join(", ") }}</li>
+{% endfor %}
+</ul>
+
+<h2>Languages</h2>
+<p>{% for l in cv.languages %}{{ l.name }} ({{ l.level | lower }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+
+<h2>References</h2>
+<ul class="plain">
+{% for r in cv.references %}
+  <li>{{ r.name }}, {{ r.role }}</li>
+{% endfor %}
+</ul>
+{% endblock %}

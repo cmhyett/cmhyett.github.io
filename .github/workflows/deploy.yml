@@ -1,0 +1,65 @@
+# Builds the site and CV PDF from data/ with build.py. On pull requests it only
+# builds (so the checks run and the result can be downloaded as an artifact);
+# on pushes to main it also deploys to GitHub Pages.
+# Needs Settings > Pages > Build and deployment > Source set to "GitHub Actions".
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check the data
+        run: python build.py --check
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra lmodern
+
+      - name: Build site and CV
+        run: python build.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/site
+
+      - name: Keep the CV PDF as a downloadable artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf
+          path: _build/site/cv.pdf
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

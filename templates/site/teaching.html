@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Teaching · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block main %}
+<h1>Teaching</h1>
+<ul class="entries">
+{% for t in cv.teaching %}
+  <li><span class="when">{{ t.term }}</span><div><strong>{{ t.course }}</strong>, {{ t.role }}, {{ t.institution }}{% if t.location %} ({{ t.location }}){% endif %}<br>{{ t.description }}</div></li>
+{% endfor %}
+</ul>
+{% endblock %}

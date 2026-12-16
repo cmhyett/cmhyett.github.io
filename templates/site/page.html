@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block description %}{{ page.summary or profile.description | trim }}{% endblock %}
+{% block main %}
+<article>
+  <h1>{{ page.title }}</h1>
+  {% if page.date %}<p class="meta">{{ page.date }}{% if page.tags %} · {{ page.tags | join(", ") }}{% endif %}</p>{% endif %}
+  {{ page.html | safe }}
+</article>
+{% endblock %}

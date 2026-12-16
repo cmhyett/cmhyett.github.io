@@ -1,0 +1,12 @@
+# Settings for the data checks in build.py.
+
+# Author names the check would flag as one person spelled two ways, but which
+# are spelled that way on purpose (for example, as printed on each paper).
+# Each group lists the spellings; the build prints a note instead of failing.
+accepted_name_variants:
+  # The line-pack paper (arXiv 2304.01955) prints "Lilach Sabban"; the CDC 2024
+  # paper (arXiv 2310.18507, IEEE) prints "Lilah Saban". Kept as printed.
+  - [Lilach Sabban, Lilah Saban]
+
+# How long an `end: present` entry stays valid after its `confirmed` date.
+present_max_age_days: 365

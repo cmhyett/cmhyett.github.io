@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Talks · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block main %}
+{% set show_abstract = true %}
+<h1>Talks</h1>
+<ul class="pubs">
+{% for t in my_talks %}
+{% include "talk.html" %}
+{% endfor %}
+</ul>
+{% if coauthored_talks %}
+<h2>Co-authored conference abstracts</h2>
+<ul class="pubs">
+{% for t in coauthored_talks %}
+{% include "talk.html" %}
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

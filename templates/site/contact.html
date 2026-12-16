@@ -1,0 +1,12 @@
+<ul class="contact">
+  {% if profile.contact.email_pdf %}
+  <li><a href="mailto:{{ profile.contact.email_pdf }}">{{ profile.contact.email_pdf }}</a></li>
+  {% elif profile.contact.email_reversed %}
+  <li><span class="reversed" aria-label="email address">{{ profile.contact.email_reversed }}</span></li>
+  {% endif %}
+  {% if profile.links.github %}<li><a href="https://github.com/{{ profile.links.github }}">GitHub</a></li>{% endif %}
+  {% if profile.links.google_scholar %}<li><a href="https://scholar.google.com/citations?user={{ profile.links.google_scholar }}">Google Scholar</a></li>{% endif %}
+  {% if profile.links.orcid %}<li><a href="https://orcid.org/{{ profile.links.orcid }}">ORCID</a></li>{% endif %}
+  {% if profile.links.stackoverflow %}<li><a href="https://stackoverflow.com/users/{{ profile.links.stackoverflow }}">Stack Overflow</a></li>{% endif %}
+  <li>{{ profile.location }}</li>
+</ul>

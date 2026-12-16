@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: {{ profile.site_url }}/sitemap.xml

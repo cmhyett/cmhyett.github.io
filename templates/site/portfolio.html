@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Portfolio · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block main %}
+<h1>Portfolio</h1>
+<ul class="entries">
+{% for page in pages %}
+  <li><span class="when">{{ page.date.year if page.date is not string else page.date[:4] }}</span><div><a href="{{ page.permalink }}"><strong>{{ page.title }}</strong></a>{% if page.summary %}<br>{{ page.summary }}{% endif %}</div></li>
+{% endfor %}
+</ul>
+{% endblock %}
