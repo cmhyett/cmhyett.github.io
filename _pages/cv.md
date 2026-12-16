@@ -21,7 +21,7 @@ Energy transition, Dynamical systems & control, Reduced-order modeling, Physics-
 
 Education
 ======
-* Ph.D., Applied Mathematics, University of Arizona, 2025 (expected)
+* Ph.D., Applied Mathematics, University of Arizona, 2025
 * M.S., Applied Mathematics, University of Arizona, 2021
 * B.S., Mathematics & Physics, University of Arizona, 2016
 
@@ -37,9 +37,12 @@ We work to determine optimal flows on a natural gas network under the coupled ga
 
 Work experience
 ======
-* 2020-05-13 to present:  __Graduate Student Researcher__, Los Alamos National Laboratory
-  
-* 2020-05-13 to present: __Graduate Research Assistant__, University of Arizona
+* Aug 2025 to present: __Developer__, JuliaHub
+  * ModelingToolkit / SciML
+
+* Summers 2020-2022, May 2024 to 2025: __Graduate Student Researcher__, Los Alamos National Laboratory
+
+* 2020 to 2025: __Graduate Research Assistant__, University of Arizona
 
 * 2023-05-13 to 2023-08-15: __Google Summer of Code, NumFocus, Contributor__, Julia/SciML
   * Developed software to symbolically discretize a given PDE on a staggered grid and handle boundary conditions

@@ -24,6 +24,6 @@ ms = Degree(title = "M.S.",
 phd = Degree(title = "Ph.D.",
              subject = "Applied Mathematics",
              institution = "University of Arizona",
-             year = 2024);
+             year = 2025);
 
 degrees = [phd, ms, bs];
