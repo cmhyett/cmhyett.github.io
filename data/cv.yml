@@ -1,0 +1,197 @@
+# Everything on the CV except publications (data/publications.bib) and talks
+# (data/talks.yml). Read by build.py for the CV page, the homepage and cv.pdf.
+#
+# Dates are YYYY or YYYY-MM. `end: present` needs `confirmed: YYYY-MM-DD`, the
+# day you last checked it is still true; the build fails once that is more
+# than a year old, so stale "present" entries can't linger.
+# `dates:` overrides how the date range is printed; start/end still drive
+# sorting and the checks.
+
+fields_of_interest:
+  - Dynamical systems and control
+  - Reduced-order modeling
+  - Physics-informed machine learning
+  - Uncertainty quantification
+  - Energy transition
+
+education:
+  - degree: Ph.D.
+    subject: Applied Mathematics
+    institution: University of Arizona
+    location: Tucson, AZ
+    start: 2019
+    end: 2025
+  - degree: M.S.
+    subject: Applied Mathematics
+    institution: University of Arizona
+    location: Tucson, AZ
+    start: 2019
+    end: 2021
+  - degree: B.S.
+    subject: Mathematics & Physics
+    institution: University of Arizona
+    location: Tucson, AZ
+    start: 2012
+    end: 2016
+
+research:
+  - title: Machine learning statistical evolution of the velocity gradient tensor
+    start: 2020
+    end: present
+    confirmed: 2026-12-16   # LATN v3 posted to arXiv on 2026-11-24
+    description: >-
+      We incorporate modern ML architectures in physics-informed reduced-order
+      models of the inherently chaotic evolution of the velocity gradient
+      tensor in isotropic turbulence.
+    keywords:
+      - Physics-informed machine learning
+      - Interpretable ML
+      - Transformers
+      - Reduced-order modeling
+  - title: Optimal natural gas flows in a network with uncertainty
+    start: 2021
+    end: 2025   # not confirmed; the last paper is CDC 2024
+    description: >-
+      We work to determine optimal flows on a natural gas network under the
+      coupled gas and energy grids upon inclusion of intermittent renewable
+      energies and under stressing scenarios.
+    keywords:
+      - PDE-constrained optimization
+      - Differentiable programming
+      - Optimization under uncertainty
+
+positions:
+  - id: juliahub
+    title: Developer
+    organization: JuliaHub
+    start: 2025-08
+    end: present
+    confirmed: 2026-12-16
+    details:
+      - ModelingToolkit / SciML
+  - id: lanl
+    title: Graduate Student Researcher
+    organization: Los Alamos National Laboratory
+    location: Los Alamos, NM
+    start: 2020-05
+    end: 2025
+    dates: Summers 2020–2022; May 2024 – 2025
+  - id: gsoc
+    title: Google Summer of Code contributor
+    organization: NumFOCUS / Julia SciML
+    start: 2023-05
+    end: 2023-08
+    details:
+      - Implemented staggered-grid symbolic discretization of PDEs in MethodOfLines.jl, including boundary conditions
+      - Modified, scheduled and analyzed CI jobs
+    link: /portfolio/gsoc/
+  - id: ua-gra
+    title: Graduate Research Assistant
+    organization: University of Arizona
+    location: Tucson, AZ
+    start: 2020
+    end: 2025
+  - id: ua-gta
+    title: Graduate Teaching Assistant
+    organization: University of Arizona
+    location: Tucson, AZ
+    start: 2019
+    end: 2020
+  - id: raytheon
+    title: Software Engineer II
+    organization: Raytheon Missile Systems
+    location: Tucson, AZ
+    start: 2016-05
+    end: 2019-08
+    details:
+      - Led a small team designing, implementing and integrating an embedded software subsystem
+      - Worked as scrum master to remove impediments, communicate timelines and expectations within and across teams, and triage failures
+
+awards:
+  - title: Orin Flanigan Scholarship
+    organization: Pipeline Simulation Interest Group
+    start: 2024-05
+  - title: NSF Data-Driven Research Training Group Traineeship
+    organization: University of Arizona College of Science, Mathematics
+    start: 2021-08
+    end: 2023-05
+  - title: Roots for Resilience Data Science Scholarship
+    organization: University of Arizona Data Science Institute and Arizona Institute for Resilience
+    start: 2022-01
+    end: 2022-05
+
+service:
+  - title: Organized and presented the Programming for Applied Mathematicians Bootcamp for incoming graduate students
+    start: 2023-08
+  - title: Mentored an undergraduate student in the NSF Data-Driven REU
+    start: 2023-07
+  - title: Organized and presented Introduction to Parallelization for the NSF Data-Driven Research Training Group
+    start: 2023-04
+  - title: Graduate mentor, American Statistical Association DataFest
+    start: 2023-03
+  - title: Organized and presented the Introduction to HPC seminar for math PhD students
+    start: 2021
+    end: 2022
+    dates: Quarterly, 2021–2022
+  - title: SIAM Brown Bag Student Colloquium organizer
+    start: 2021-08
+    end: 2022-05
+  - title: Certified Scrum Master, Scaled Agile Framework
+    start: 2018-07
+    end: 2019-07
+
+teaching:
+  - course: Math 112
+    role: Teaching Assistant
+    institution: University of Arizona
+    term: Fall 2019
+    start: 2019-08
+    location: Tucson, AZ
+    description: Assisted in development of course materials, leading lectures, and grading.
+  - course: Math 112
+    role: Teaching Assistant
+    institution: University of Arizona
+    term: Spring 2020
+    start: 2020-01
+    location: Hybrid online
+    description: Assisted in development of course materials, leading lectures, and grading.
+
+programming_languages:
+  - name: Julia
+    level: Proficient
+    note: Research software and open-source contributions (SciML, DifferentialEquations, Flux)
+  - name: Python
+    level: Proficient
+    note: Research software (PyTorch, TensorFlow)
+  - name: C/C++
+    level: Proficient
+    note: Embedded software at Raytheon Missile Systems
+  - name: Bash
+    level: Comfortable
+  - name: Matlab
+    level: Comfortable
+  - name: Ada
+  - name: CUDA
+    level: Beginner
+
+skills:
+  - label: HPC
+    items: [Slurm, MPI, Docker]
+  - label: Methodologies
+    items: [Continuous integration, Test-driven development, Agile]
+  - label: Collaboration
+    items: [git, GitHub, LaTeX, Linux]
+
+languages:
+  - name: English
+    level: Native speaker
+  - name: Spanish
+    level: Basic
+  - name: Amharic
+    level: Beginner
+
+references:
+  - name: Dr. Michael Chertkov
+    role: PhD advisor
+  - name: Dr. Daniel Livescu
+    role: PhD advisor

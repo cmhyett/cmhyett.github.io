@@ -1,0 +1,39 @@
+{% set fullname = profile.name.first ~ " " ~ profile.name.last %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ fullname }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ profile.description | trim }}{% endblock %}">
+  <link rel="canonical" href="{{ profile.site_url }}{{ path }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ self.title() }}">
+  <meta property="og:description" content="{{ self.description() }}">
+  <meta property="og:url" content="{{ profile.site_url }}{{ path }}">
+  <meta property="og:image" content="{{ profile.site_url }}/{{ profile.images.avatar }}">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{{ person_ld | safe }}
+  </script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <header class="site">
+    <a class="name" href="/">{{ fullname }}</a>
+    <nav>
+      <a href="/cv/"{% if path == "/cv/" %} aria-current="page"{% endif %}>CV</a>
+      <a href="/publications/"{% if path == "/publications/" %} aria-current="page"{% endif %}>Publications</a>
+      <a href="/talks/"{% if path == "/talks/" %} aria-current="page"{% endif %}>Talks</a>
+      <a href="/teaching/"{% if path == "/teaching/" %} aria-current="page"{% endif %}>Teaching</a>
+      <a href="/portfolio/"{% if path.startswith("/portfolio/") %} aria-current="page"{% endif %}>Portfolio</a>
+    </nav>
+  </header>
+  <main>
+{% block main %}{% endblock %}
+  </main>
+  <footer class="site">
+    {% include "contact.html" %}
+  </footer>
+</body>
+</html>

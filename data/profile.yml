@@ -1,0 +1,42 @@
+# Who I am and how to reach me. Read by build.py for every page and the CV PDF.
+
+name:
+  first: Criston
+  last: Hyett
+headline: Applied mathematician
+# One sentence; used for the page description, link previews and search snippets.
+description: >-
+  Criston Hyett, applied mathematician: Lagrangian turbulence closures,
+  component-based modeling and scientific machine learning.
+location: Rochester, MN
+site_url: https://cmhyett.github.io
+
+# Current role, shown under the name on the homepage. Must match a position in cv.yml.
+current_position: juliahub
+
+contact:
+  # Stored reversed and shown with CSS on the site, so the plain address isn't
+  # in the page source. Left out of the PDF unless email_pdf is set.
+  email_reversed: moc.liamg@tteyhmc
+  # Set this once the hyett-research.org address is working; it then goes on
+  # the site and in the PDF in place of the reversed one.
+  email_pdf: ""
+
+links:
+  github: cmhyett
+  google_scholar: -2j2594AAAAJ
+  stackoverflow: 21782180/criston
+  orcid: ""
+
+images:
+  avatar: images/avatar.png
+  qr_code: images/qrCode.png
+
+# Research statement for the homepage. Plain text, one paragraph per item.
+# DRAFT written from the site description during Phase 1: rewrite in your own words.
+summary:
+  - >-
+    My research is on Lagrangian closures for turbulence, using
+    physics-informed machine learning and reduced-order models of the velocity
+    gradient, and on component-based modeling of multi-domain engineering
+    systems.

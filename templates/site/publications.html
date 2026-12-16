@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Publications · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block head %}
+  <script type="application/ld+json">
+{{ articles_ld | safe }}
+  </script>
+{% endblock %}
+{% block main %}
+<h1>Publications</h1>
+{% if profile.links.google_scholar %}
+<p>Also on <a href="https://scholar.google.com/citations?user={{ profile.links.google_scholar }}">Google Scholar</a>.</p>
+{% endif %}
+{% if peer_reviewed %}
+<h2>Journal and conference papers</h2>
+<ul class="pubs">
+{% for p in peer_reviewed %}
+{% include "pub.html" %}
+{% endfor %}
+</ul>
+{% endif %}
+{% if preprints %}
+<h2>Preprints</h2>
+<ul class="pubs">
+{% for p in preprints %}
+{% include "pub.html" %}
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

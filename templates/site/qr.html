@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}QR code · {{ profile.name.first }} {{ profile.name.last }}{% endblock %}
+{% block main %}
+<h1>QR code</h1>
+<p><img src="/{{ profile.images.qr_code }}" alt="QR code linking to {{ profile.site_url }}" width="240"></p>
+{% endblock %}

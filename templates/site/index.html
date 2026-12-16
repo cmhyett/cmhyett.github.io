@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="intro">
+  <img class="avatar" src="/{{ profile.images.avatar }}" alt="{{ profile.name.first }} {{ profile.name.last }}" width="140" height="140">
+  <div>
+    <h1>{{ profile.name.first }} {{ profile.name.last }}</h1>
+    <p class="role">{{ current.title }}, {{ current.organization }}{% if current.details %} ({{ current.details | join(", ") }}){% endif %}</p>
+    {% for para in profile.summary %}
+    <p>{{ para }}</p>
+    {% endfor %}
+  </div>
+</section>
+
+<h2>Selected work</h2>
+<ul class="pubs">
+{% for p in selected %}
+{% include "pub.html" %}
+{% endfor %}
+</ul>
+<p><a href="/publications/">All publications</a> · <a href="/cv/">CV</a> · <a href="/cv.pdf">CV (PDF)</a></p>
+{% endblock %}

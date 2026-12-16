@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for loc in ["/", "/cv/", "/publications/", "/talks/", "/teaching/", "/portfolio/"] %}
+  <url><loc>{{ profile.site_url }}{{ loc }}</loc><lastmod>{{ built }}</lastmod></url>
+{% endfor %}
+{% for page in pages %}
+  <url><loc>{{ profile.site_url }}{{ page.permalink }}</loc></url>
+{% endfor %}
+  <url><loc>{{ profile.site_url }}/cv.pdf</loc><lastmod>{{ built }}</lastmod></url>
+</urlset>

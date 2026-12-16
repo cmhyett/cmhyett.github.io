@@ -1,0 +1,82 @@
+% The one bibliography for the site and the CV. Read by build.py.
+%
+% Every entry needs a link: doi, eprint (arXiv) or url. The build fails otherwise.
+% Use month so entries sort and date correctly.
+% keywords flags (comma-separated):
+%   selected      shown on the homepage and first on the CV
+%   first-author  marked in lists
+% Extra fields build.py understands:
+%   code            link to the code
+%   old_permalinks  old site URLs, separated by spaces, that should redirect here
+%   status          preprint | in-review | to-appear (shown, and checked against dates)
+
+@misc{hyett2025lagrangian,
+  title         = {Lagrangian Attention Tensor Networks for Velocity Gradient Statistical Modeling},
+  author        = {Hyett, Criston and Tian, Yifeng and Woodward, Michael and Stepanov, Mikhail and Fryer, Chris and Livescu, Daniel and Chertkov, Michael},
+  year          = {2025},
+  month         = feb,
+  eprint        = {2502.07078},
+  archiveprefix = {arXiv},
+  status        = {preprint},
+  code          = {https://github.com/dlivescu/LATN},
+  keywords      = {selected, first-author},
+  old_permalinks = {/publication/2025-02-01-Lagrangian-Attention-Tensor-Networks-for-Velocity-Gradient-Statistical-Modeling /publication/2024-01-01-Improving-velocity-gradient-statistical-topology-using-parameterized-Lagrangian-deformation-networks}
+}
+
+@inproceedings{hyett2024differentiable,
+  title         = {Differentiable Simulator For Dynamic and Stochastic Optimal Gas and Power Flows},
+  author        = {Hyett, Criston and Pagnier, Laurent and Alisse, Jean and Goldshtein, Igal and Saban, Lilah and Ferrando, Robert and Chertkov, Michael},
+  booktitle     = {2024 IEEE 63rd Conference on Decision and Control (CDC)},
+  pages         = {98--105},
+  year          = {2024},
+  month         = dec,
+  publisher     = {IEEE},
+  doi           = {10.1109/CDC56724.2024.10886588},
+  eprint        = {2310.18507},
+  archiveprefix = {arXiv},
+  keywords      = {selected, first-author},
+  old_permalinks = {/publication/2024-01-01-Differentiable-Simulator-For-Dynamic-and-Stochastic-Optimal-Gas-and-Power-Flows}
+}
+
+@article{tian2023lagrangian,
+  title         = {Lagrangian large eddy simulations via physics-informed machine learning},
+  author        = {Tian, Yifeng and Woodward, Michael and Stepanov, Mikhail and Fryer, Chris and Hyett, Criston and Livescu, Daniel and Chertkov, Michael},
+  journal       = {Proceedings of the National Academy of Sciences},
+  volume        = {120},
+  number        = {34},
+  pages         = {e2213638120},
+  year          = {2023},
+  month         = aug,
+  doi           = {10.1073/pnas.2213638120},
+  eprint        = {2207.04012},
+  archiveprefix = {arXiv},
+  old_permalinks = {/publication/2022-01-01-Lagrangian-Large-Eddy-Simulations-via-Physics-Informed-Machine-Learning}
+}
+
+@article{woodward2023physics,
+  title         = {Physics-informed machine learning with smoothed particle hydrodynamics: Hierarchy of reduced {L}agrangian models of turbulence},
+  author        = {Woodward, Michael and Tian, Yifeng and Hyett, Criston and Fryer, Chris and Stepanov, Mikhail and Livescu, Daniel and Chertkov, Michael},
+  journal       = {Physical Review Fluids},
+  volume        = {8},
+  number        = {5},
+  pages         = {054602},
+  year          = {2023},
+  month         = may,
+  doi           = {10.1103/PhysRevFluids.8.054602},
+  eprint        = {2110.13311},
+  archiveprefix = {arXiv},
+  old_permalinks = {/publication/2021-01-01-Physics-Informed-Machine-Learning-of-SPH-Machine-Learning-Lagrangian-Turbulence}
+}
+
+@inproceedings{hyett2023control,
+  title         = {Control of Line Pack in Natural Gas System: Balancing Limited Resources under Uncertainty},
+  author        = {Hyett, Criston and Pagnier, Laurent and Alisse, Jean and Sabban, Lilach and Goldshtein, Igal and Chertkov, Michael},
+  booktitle     = {PSIG Annual Meeting},
+  number        = {PSIG-2314},
+  year          = {2023},
+  publisher     = {Pipeline Simulation Interest Group},
+  eprint        = {2304.01955},
+  archiveprefix = {arXiv},
+  keywords      = {first-author},
+  old_permalinks = {/publication/2023-01-01-Control-of-Line-Pack-in-Natural-Gas-System-Balancing-Limited-Resources-under-Uncertainty}
+}

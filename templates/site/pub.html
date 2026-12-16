@@ -1,0 +1,7 @@
+{# One publication as a list item. Expects `p`. #}
+<li id="{{ p.key }}" class="pub">
+  <span class="title">{% if p.main_link %}<a href="{{ p.main_link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+  <span class="authors">{{ p.authors | authors }}</span>
+  <span class="venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.date.short() }}.{% if p.status == "preprint" %} Preprint.{% endif %}</span>
+  <span class="links">{% for label, href in p.links %}<a href="{{ href }}">{{ label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% if "first-author" in p.flags %} · <span class="tag">first author</span>{% endif %}</span>
+</li>

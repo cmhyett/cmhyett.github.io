@@ -1,0 +1,9 @@
+{# One talk as a list item. Expects `t`. #}
+<li id="{{ t.id }}" class="pub">
+  <span class="title">{% if t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span>
+  <span class="authors">{{ t._authors | authors }}</span>
+  <span class="venue">{{ t.venue }}{% if t.session %}, {{ t.session }}{% endif %}{% if t.location %}, {{ t.location }}{% endif %}, {{ t._when }}.</span>
+  {% if t.abstract and show_abstract is defined and show_abstract %}
+  <details><summary>Abstract</summary><p>{{ t.abstract }}</p></details>
+  {% endif %}
+</li>
