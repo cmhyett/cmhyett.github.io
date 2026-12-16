@@ -1,0 +1,14 @@
+*~
+*.aux
+*.bbl
+*.log
+*.out
+*.dvi
+*.xml
+*.bst
+*.bcf
+*.blg
+
+# build output and built CV PDFs stay out of the repo
+_site/
+markdown_generator/CV/*.pdf
